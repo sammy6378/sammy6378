@@ -3,7 +3,6 @@
 
 I design and build software products that solve real-world problems — from scalable backend systems and modern web applications to mobile experiences and AI-powered solutions.
 
-Based in Nairobi, Kenya. Building for Africa and beyond.
 
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-333333?style=flat-square&logo=gmail)](mailto:samuel.developer202@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/samuel-mwangi-scrip/)
