@@ -68,40 +68,6 @@ I enjoy working on challenging problems, turning ideas into functional products,
 ![AI Agents](https://img.shields.io/badge/AI_Agents-6E56CF?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
 
-## Selected Projects
-
-A selection of products and solutions I've worked on across different industries.
-
-### MediConnect
-**Healthcare Technology · AI · Full-Stack Development**
-
-A healthcare platform designed to connect patients, healthcare professionals and medical facilities through an organized digital experience.
-
-`TypeScript` `NestJS` `React` `PostgreSQL` `OpenAI`
-
-### MamaCare AI
-**AI · Digital Health · Mobile Development**
-
-An AI-powered solution designed to support pregnant mothers with accessible health information and intelligent assistance, with a focus on the Kenyan healthcare context.
-
-`OpenAI` `React Native` `Supabase`
-
-### Profyl
-**Product Development · Web Applications**
-
-A digital product focused on delivering a streamlined user experience and practical functionality.
-
-### MobiPay
-**FinTech · Payment Integrations**
-
-A payment-focused project exploring digital financial services and streamlined transaction experiences.
-
-### Car Rental Platform
-**Backend Engineering · API Development**
-
-A backend-driven car rental solution built with a modern TypeScript stack.
-
-`Hono` `Drizzle ORM`
 
 ## Experience & Community
 
